@@ -1,0 +1,1 @@
+Since last time I made five wire frames for the game's menus and a design composition. Making the video went smoothly and didn't take too long. Next things to do are researching Canadian ghost stories for content to include in the game and create some graphics for UI elements and menus.
