@@ -1,0 +1,1 @@
+Over the course of the reading week, I worked a bit more on the overall controls of the game to try and make them feel more smooth. I also tested some more features that include interaction with objects to help advance our progress for that part of the game.
