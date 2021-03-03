@@ -1,0 +1,1 @@
+This was a slow week for progress on the project. Window graphics for menus have been conceptualized. I would like to decide on a unique-looking font for the game's text and UI, but it is not so important. It will be something to remember for later. This week will be more of the same; menu graphics work with ghost research or modelling some ghost clues on the side.
