@@ -1,0 +1,1 @@
+This week, me and Ben divided up the main load of programming and creation that would need to be completed for the beta presentation. we got together in a call, made notes, and assigned roles for us each to take on and complete. we will be working in separate branches in the git repo and merger them later to create the beta game.
