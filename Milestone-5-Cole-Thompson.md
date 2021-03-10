@@ -1,0 +1,1 @@
+New graphical assets have been made since the last milestone, including a tree model and a large text box 2D graphics for menu use. This week will consist of continuing this work, focused on making more varied tree models.
