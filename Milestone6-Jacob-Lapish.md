@@ -1,0 +1,1 @@
+this week, after me and Ben split up our tasks, I began working on the main environment for our game. I added ambient lighting, prepared the environment for 3d assets, and fixed some compatibility issues with our controls.
