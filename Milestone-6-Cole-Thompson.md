@@ -1,0 +1,1 @@
+This week was basically the same as last week. More work on environment models and menu graphics. For Friday, there will be a HUD element done and at least three distinct tree models, with a picnic table and a shack.
