@@ -1,0 +1,1 @@
+The beta presentation took place since last milestone. I prepared several models for the demo's environment, including a few different trees, a picnic bench, and a run-down shack. I think the tree models could be improved, so I will make some adjustments to them before the final presentation. Texture work needs to be done for all the models.
