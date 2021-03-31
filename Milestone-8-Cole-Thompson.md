@@ -1,0 +1,1 @@
+This week has been mostly improving the topography of models, UV mapping, and making textures. This week will consist of the same work, completing textures for the models I have produced.
